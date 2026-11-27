@@ -1,0 +1,47 @@
+{
+  "processes": [
+    {
+      "Process": "P1",
+      "Arrival": 0,
+      "Burst": 5,
+      "Priority": 2
+    },
+    {
+      "Process": "P2",
+      "Arrival": 1,
+      "Burst": 3,
+      "Priority": 1
+    },
+    {
+      "Process": "P3",
+      "Arrival": 2,
+      "Burst": 1,
+      "Priority": 3
+    }
+  ],
+  "memory_blocks": [
+    100,
+    500,
+    200,
+    300,
+    600
+  ],
+  "memory_processes": [
+    212,
+    417,
+    112,
+    426
+  ],
+  "disk_requests": [
+    98,
+    183,
+    37,
+    122,
+    14,
+    124,
+    65,
+    67
+  ],
+  "initial_head": 53,
+  "disk_size": 200
+}
